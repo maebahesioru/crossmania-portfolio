@@ -17,7 +17,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog/twitter-election-tech", priority: 0.7, freq: "monthly" },
     { path: "/blog/homelab-n100", priority: 0.7, freq: "monthly" },
     { path: "/blog/ai-agent-development", priority: 0.7, freq: "monthly" },
-    { path: "/blog/encuentro-2026", priority: 0.6, freq: "yearly" },
     // /bbs /donate /mirror は metadata.robots で noindex なので sitemap には載せない
     { path: "/terms", priority: 0.3, freq: "yearly" },
     { path: "/privacy", priority: 0.3, freq: "yearly" },

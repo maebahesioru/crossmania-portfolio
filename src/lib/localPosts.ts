@@ -81,10 +81,4 @@ export const LOCAL_POSTS: LocalPost[] = [
     date: "2026-10-12",
     tag: "AI",
   },
-  {
-    title: "El Encuentro 2026: el evento Solana del año llega a Madrid",
-    href: "/blog/encuentro-2026",
-    date: "2026-10-07",
-    tag: "イベント",
-  },
 ];
